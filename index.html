@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#111126">
+<meta name="description" content="The Everyday Sutra — ancient wisdom, modern living, meaningful growth.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>The Everyday Sutra</title>
+<style>
+:root{--night:#101024;--night2:#191832;--panel:#211f3d;--panel2:#292545;--gold:#e7c98b;--gold2:#f4dfb0;--lav:#c7b8ed;--muted:#b9b3cc;--white:#fbf8ff;--line:rgba(231,201,139,.22);--shadow:0 18px 55px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#292044 0%,transparent 36%),radial-gradient(ellipse at 0% 45%,#1d1c3b 0%,transparent 38%),var(--night);color:var(--white);font-family:Georgia,'Times New Roman',serif;min-height:100vh}
+button,textarea,input{font:inherit}button{cursor:pointer}.shell{max-width:1120px;margin:auto;padding:0 20px 100px}.topbar{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line);gap:12px}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:24px;box-shadow:0 0 24px #d9bd7630}.brand-name{font-size:15px;letter-spacing:2.5px;text-transform:uppercase}.brand-tag{font:10px Arial,sans-serif;color:var(--muted);letter-spacing:1.5px;margin-top:4px}.top-actions{display:flex;gap:8px}.ghost,.gold-btn,.nav-btn,.tile-btn{border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--white);padding:10px 15px}.ghost{font:12px Arial,sans-serif}.gold-btn{background:linear-gradient(135deg,#f2dfb3,#d4ad69);color:#211b2b;border:0;font:600 13px Arial,sans-serif;padding:13px 20px;box-shadow:0 8px 24px #d9bd7625}.hero{position:relative;overflow:hidden;margin:30px 0 24px;padding:clamp(28px,6vw,66px);border:1px solid var(--line);border-radius:28px;background:linear-gradient(125deg,rgba(48,39,77,.92),rgba(20,21,45,.88)),radial-gradient(circle at 80% 20%,#8063a455,transparent 40%);box-shadow:var(--shadow)}.hero:after{content:"☾";position:absolute;right:7%;top:4%;font-size:clamp(120px,24vw,240px);line-height:1;color:#f0dca7;opacity:.10;transform:rotate(-18deg);pointer-events:none}.eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}h1{font-size:clamp(38px,7vw,70px);font-weight:400;line-height:1.04;max-width:680px;margin:18px 0}.hero p{font-size:17px;line-height:1.7;color:#d4cfe1;max-width:560px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}.section-head{display:flex;justify-content:space-between;align-items:end;margin:34px 0 16px;gap:12px}.section-head h2{font-size:27px;font-weight:400;margin:0}.section-head p{font:12px Arial,sans-serif;color:var(--muted);margin:6px 0 0}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card{border:1px solid var(--line);border-radius:20px;padding:21px;background:linear-gradient(145deg,rgba(40,37,70,.92),rgba(27,26,52,.92));min-height:170px;box-shadow:0 12px 32px #0002}.card .symbol{font-size:25px;color:var(--gold);margin-bottom:17px}.card h3{font-size:20px;font-weight:400;margin:0 0 8px}.card p{font:13px/1.6 Arial,sans-serif;color:var(--muted);margin:0 0 16px}.tile-btn{font:12px Arial,sans-serif;padding:8px 13px;color:var(--gold2)}.quote{margin:22px 0;padding:24px;border-left:2px solid var(--gold);background:#ffffff08;border-radius:0 16px 16px 0}.quote p{font-size:21px;line-height:1.5;margin:0 0 10px}.quote small{font:11px Arial,sans-serif;color:var(--gold);letter-spacing:1.5px;text-transform:uppercase}.page{display:none;animation:fade .25s ease}.page.active{display:block}@keyframes fade{from{opacity:.3;transform:translateY(5px)}to{opacity:1;transform:none}}.page-intro{padding:38px 0 20px}.page-intro h1{font-size:clamp(34px,6vw,52px);margin:12px 0}.page-intro p{font:15px/1.7 Arial,sans-serif;color:var(--muted);max-width:680px}.content-card{background:#211f3de8;border:1px solid var(--line);border-radius:20px;padding:23px;margin:14px 0}.content-card h3{font-size:22px;font-weight:400;margin:0 0 10px}.content-card p,.content-card li{font:14px/1.75 Arial,sans-serif;color:#d0cadc}.content-card ul{padding-left:20px}.prompt{color:var(--gold2)!important;font-family:Georgia,serif!important;font-size:19px!important}.journal textarea{width:100%;min-height:150px;background:#15152c;color:var(--white);border:1px solid var(--line);border-radius:14px;padding:15px;resize:vertical;line-height:1.6}.journal-list{display:grid;gap:10px;margin-top:15px}.entry{border:1px solid var(--line);border-radius:12px;padding:13px;background:#ffffff08;font:13px/1.5 Arial,sans-serif;color:#ddd}.entry small{display:block;color:var(--gold);margin-bottom:6px}.timer{font-size:clamp(48px,12vw,82px);text-align:center;color:var(--gold2);margin:18px 0;font-variant-numeric:tabular-nums}.timer-controls{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.bottom-nav{position:fixed;z-index:5;bottom:0;left:0;right:0;background:rgba(15,15,34,.94);backdrop-filter:blur(16px);border-top:1px solid var(--line);padding:9px max(10px,env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:4px}.nav-btn{border:0;border-radius:13px;padding:9px 13px;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:65px;color:#bdb6cf;font:10px Arial,sans-serif}.nav-btn span:first-child{font-size:18px}.nav-btn.active{background:#e7c98b18;color:var(--gold2)}.footer{text-align:center;color:#827b98;font:11px Arial,sans-serif;padding:35px 0 10px}.notice{font:12px/1.6 Arial,sans-serif;color:var(--muted);margin-top:12px}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pill{display:inline-block;border:1px solid var(--line);border-radius:30px;padding:7px 11px;color:var(--gold2);font:11px Arial,sans-serif;margin:4px 4px 0 0}
+@media(max-width:700px){.shell{padding:0 14px 105px}.topbar{padding:16px 0}.brand-name{font-size:12px;letter-spacing:1.8px}.brand-mark{width:37px;height:37px}.top-actions .ghost{display:none}.hero{margin-top:18px;border-radius:22px}.grid{grid-template-columns:1fr 1fr;gap:10px}.card{padding:16px;min-height:165px}.card h3{font-size:17px}.card p{font-size:12px}.section-head h2{font-size:23px}.two-col{grid-template-columns:1fr}.nav-btn{min-width:0;flex:1;padding:8px 3px;font-size:9px}.nav-btn span:first-child{font-size:17px}.bottom-nav{gap:0}.brand-tag{font-size:9px}}
+@media(max-width:390px){.grid{grid-template-columns:1fr}.nav-btn{font-size:8px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="topbar">
+  <div class="brand"><div class="brand-mark">☾</div><div><div class="brand-name">The Everyday Sutra</div><div class="brand-tag">ANCIENT WISDOM · MODERN LIVING</div></div></div>
+  <div class="top-actions"><button class="ghost" onclick="showPage('about')">Our philosophy</button><button class="gold-btn" onclick="showPage('meditate')">Begin within</button></div>
+</header>
+
+<main>
+<section id="home" class="page active">
+  <div class="hero">
+    <div class="eyebrow">A space to return to yourself</div>
+    <h1>Make room for<br><em>the meaningful.</em></h1>
+    <p>A gentle companion for conscious living — bringing together mindful moments, inner exploration and everyday practices that help you live with greater intention.</p>
+    <div class="hero-actions"><button class="gold-btn" onclick="showPage('meditate')">Explore meditation&nbsp; ↗</button><button class="ghost" onclick="showPage('journal')">Open your journal</button></div>
+  </div>
+  <div class="section-head"><div><h2>Your daily pause</h2><p>A small moment can shift the whole day.</p></div><span class="eyebrow">TODAY</span></div>
+  <div class="quote"><p id="dailyQuote">“You do not have to see the whole staircase. Begin with the step beneath your feet.”</p><small id="dailyLabel">A reminder for the present moment</small></div>
+  <div class="section-head"><div><h2>Explore your path</h2><p>Choose what your mind, body or spirit needs today.</p></div></div>
+  <div class="grid">
+    <article class="card"><div class="symbol">☾</div><h3>Meditate</h3><p>Pause, breathe and create a little space within.</p><button class="tile-btn" onclick="showPage('meditate')">Find stillness →</button></article>
+    <article class="card"><div class="symbol">✧</div><h3>Daily practice</h3><p>Simple rituals to bring awareness into ordinary moments.</p><button class="tile-btn" onclick="showPage('practice')">Begin today →</button></article>
+    <article class="card"><div class="symbol">❋</div><h3>Reflect</h3><p>Meet yourself with curiosity through journaling.</p><button class="tile-btn" onclick="showPage('journal')">Write freely →</button></article>
+    <article class="card"><div class="symbol">𖤓</div><h3>Learn</h3><p>Explore mindful and conscious ways of living.</p><button class="tile-btn" onclick="showPage('learn')">Explore ideas →</button></article>
+    <article class="card"><div class="symbol">☼</div><h3>Experiences</h3><p>Gatherings, workshops and spaces to grow together.</p><button class="tile-btn" onclick="showPage('events')">Discover more →</button></article>
+    <article class="card"><div class="symbol">♡</div><h3>Our philosophy</h3><p>A universal approach to awareness, connection and growth.</p><button class="tile-btn" onclick="showPage('about')">Get to know us →</button></article>
+  </div>
+</section>
+
+<section id="meditate" class="page">
+  <div class="page-intro"><div class="eyebrow">Return to the breath</div><h1>Meditation & stillness</h1><p>You don't need to silence every thought. Simply notice, soften and begin again. Use this gentle timer for a quiet pause.</p></div>
+  <div class="content-card">
+    <h3>Your quiet moment</h3><p>Choose a duration, settle into a comfortable position and let your breathing find its natural rhythm.</p>
+    <div class="timer" id="timer">05:00</div>
+    <div class="timer-controls"><button class="gold-btn" id="timerStart" onclick="toggleTimer()">Start</button><button class="ghost" onclick="resetTimer()">Reset</button></div>
+    <p class="notice" id="timerMessage" style="text-align:center">A simple timer — no pressure, no perfect way to meditate.</p>
+    <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:15px"><button class="tile-btn" onclick="setTimer(3)">3 min</button><button class="tile-btn" onclick="setTimer(5)">5 min</button><button class="tile-btn" onclick="setTimer(10)">10 min</button><button class="tile-btn" onclick="setTimer(15)">15 min</button></div>
+  </div>
+  <div class="content-card"><h3>A simple breathing practice</h3><ol><li>Rest one hand on your heart and one on your belly.</li><li>Inhale gently through your nose for a comfortable count of four.</li><li>Exhale slowly, without forcing or holding your breath.</li><li>Repeat for a few rounds. If counting feels uncomfortable, breathe naturally.</li></ol><p class="notice">Stop if you feel dizzy or uncomfortable. Meditation is a wellbeing practice, not medical treatment.</p></div>
+</section>
+
+<section id="practice" class="page">
+  <div class="page-intro"><div class="eyebrow">Small rituals, meaningful shifts</div><h1>Daily practice</h1><p>Conscious living is not about doing everything perfectly. It is about bringing a little more presence to what is already here.</p></div>
+  <div class="content-card"><div class="eyebrow">A moment of intention</div><p class="prompt" id="practicePrompt">Before reaching for your phone, take three gentle breaths and notice how you feel.</p><button class="gold-btn" onclick="newPrompt()">Give me another practice</button></div>
+  <div class="grid">
+    <article class="card"><div class="symbol">☀</div><h3>Morning</h3><p>Set one clear intention for the day. Keep it kind and achievable.</p></article>
+    <article class="card"><div class="symbol">❋</div><h3>Midday</h3><p>Step away for two minutes. Unclench your jaw and soften your shoulders.</p></article>
+    <article class="card"><div class="symbol">☾</div><h3>Evening</h3><p>Name one thing you appreciated and one thing you can release for tonight.</p></article>
+  </div>
+</section>
+
+<section id="journal" class="page">
+  <div class="page-intro"><div class="eyebrow">A conversation with yourself</div><h1>Your reflection journal</h1><p>There is no right answer here. Write honestly, gently and without needing to make it beautiful.</p></div>
+  <div class="content-card journal"><div class="eyebrow">Today's reflection</div><p class="prompt" id="journalPrompt">What would it look like to give yourself the same patience you offer someone you love?</p><textarea id="journalText" placeholder="Begin wherever you are..."></textarea><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="gold-btn" onclick="saveEntry()">Save reflection on this device</button><button class="ghost" onclick="newJournalPrompt()">New prompt</button></div><p class="notice">Privacy note: entries are stored in this browser on this device. They are not uploaded to an account or backed up online. Avoid entering highly sensitive information.</p><div class="section-head"><div><h2>Past reflections</h2><p>Your saved entries on this device.</p></div></div><div id="entries" class="journal-list"></div></div>
+</section>
+
+<section id="learn" class="page">
+  <div class="page-intro"><div class="eyebrow">Explore with curiosity</div><h1>The conscious living library</h1><p>Ideas and practices for bringing awareness into the way we think, relate, work and move through the world.</p></div>
+  <div class="content-card"><span class="pill">MINDFULNESS</span><h3>Presence in everyday life</h3><p>Mindfulness is the practice of noticing the present moment with openness. Try bringing your full attention to one ordinary activity today — drinking tea, walking or listening to someone.</p></div>
+  <div class="content-card"><span class="pill">SELF-REFLECTION</span><h3>Getting curious about your patterns</h3><p>Notice a recurring thought without judging yourself for having it. Ask: Is this thought useful? What else might be true? Curiosity can create room for a more intentional response.</p></div>
+  <div class="content-card"><span class="pill">CONSCIOUS LIVING</span><h3>Living by your values</h3><p>Choose one value that matters to you — kindness, creativity, simplicity or courage. Identify one small action that expresses it today.</p></div>
+  <div class="content-card"><span class="pill">GRATITUDE</span><h3>Noticing what is already here</h3><p>Gratitude does not require ignoring difficulty. It is simply making space to notice something supportive, beautiful or meaningful alongside everything else.</p></div>
+</section>
+
+<section id="events" class="page">
+  <div class="page-intro"><div class="eyebrow">Gather, learn, experience</div><h1>Experiences & workshops</h1><p>Spaces for shared learning, mindful connection and conscious growth.</p></div>
+  <div class="content-card"><div class="eyebrow">Coming soon</div><h3>Guided meditation circles</h3><p>Gentle group sessions designed to make space for stillness, reflection and connection.</p><span class="pill">ONLINE / IN PERSON</span></div>
+  <div class="content-card"><div class="eyebrow">Coming soon</div><h3>Sound & relaxation experiences</h3><p>Restorative sessions using sound, silence and mindful attention to invite rest and reflection.</p><span class="pill">EXPERIENTIAL WELLBEING</span></div>
+  <div class="content-card"><div class="eyebrow">For organisations</div><h3>Conscious workplace wellbeing</h3><p>Explore mindful pauses, reflective learning and wellbeing experiences for teams and workplaces.</p><span class="pill">CORPORATE WELLBEING</span></div>
+  <p class="notice">These are planned offerings, not confirmed or bookable events yet. Contact us to express interest.</p>
+</section>
+
+<section id="about" class="page">
+  <div class="page-intro"><div class="eyebrow">The meaning behind the journey</div><h1>Ancient wisdom.<br><em>Modern living.</em></h1><p>The Everyday Sutra is a space for exploring conscious living through practical wisdom, mindful experiences and everyday choices.</p></div>
+  <div class="content-card"><h3>Our intention</h3><p>We believe wellbeing can be woven into ordinary life. It can begin with a breath, a thoughtful question, a moment of gratitude or a more compassionate choice.</p></div>
+  <div class="content-card"><h3>Our approach</h3><p>Universal, inclusive and curious. We welcome different backgrounds and perspectives, without asking anyone to follow a particular religion or belief system.</p><p>We bring together mindfulness, self-reflection, learning, community and experiences that support a more intentional way of living.</p></div>
+  <div class="content-card"><h3>Connect with us</h3><p>Have an idea, want to collaborate or interested in a workshop?</p><a class="gold-btn" style="display:inline-block;text-decoration:none" href="mailto:hello@theeverydaysutra.com?subject=Hello%20Everyday%20Sutra">Email us</a><p class="notice">Replace this placeholder email with your real business email before public launch.</p></div>
+</section>
+</main>
+<footer class="footer">THE EVERYDAY SUTRA · ANCIENT WISDOM, MODERN LIVING<br><br>Created as an early concept. Content is for general wellbeing and education, not medical advice.</footer>
+</div>
+
+<nav class="bottom-nav" aria-label="Main navigation">
+<button class="nav-btn active" data-page="home" onclick="showPage('home')"><span>⌂</span>Home</button>
+<button class="nav-btn" data-page="meditate" onclick="showPage('meditate')"><span>☾</span>Meditate</button>
+<button class="nav-btn" data-page="practice" onclick="showPage('practice')"><span>✧</span>Practice</button>
+<button class="nav-btn" data-page="journal" onclick="showPage('journal')"><span>✎</span>Journal</button>
+<button class="nav-btn" data-page="learn" onclick="showPage('learn')"><span>❋</span>Learn</button>
+<button class="nav-btn" data-page="events" onclick="showPage('events')"><span>☆</span>Events</button>
+</nav>
+<script>
+const pageNames=['home','meditate','practice','journal','learn','events','about'];
+function showPage(name){pageNames.forEach(p=>document.getElementById(p).classList.toggle('active',p===name));document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.page===name));window.scrollTo({top:0,behavior:'smooth'});if(name==='journal')renderEntries();}
+const practices=["Before reaching for your phone, take three gentle breaths and notice how you feel.","Drink a glass of water slowly, giving the moment your full attention.","Step outside and notice three details you might usually overlook.","Pause before your next task and ask: what matters most right now?","Offer yourself one kind sentence, especially if today feels difficult.","Listen to someone without planning what you will say next.","Let one unnecessary task go today and make room for rest."];
+const journals=["What would it look like to give yourself the same patience you offer someone you love?","What has been asking for your attention lately?","Which small moment today made you feel most present?","What are you ready to approach with a little more curiosity?","What does a meaningful day look like to you, beyond productivity?"];
+function newPrompt(){document.getElementById('practicePrompt').textContent=practices[Math.floor(Math.random()*practices.length)];}
+function newJournalPrompt(){document.getElementById('journalPrompt').textContent=journals[Math.floor(Math.random()*journals.length)];}
+let remaining=300,interval=null;
+function paintTimer(){let m=String(Math.floor(remaining/60)).padStart(2,'0'),s=String(remaining%60).padStart(2,'0');document.getElementById('timer').textContent=m+':'+s;}
+function setTimer(min){clearInterval(interval);interval=null;remaining=min*60;paintTimer();document.getElementById('timerStart').textContent='Start';document.getElementById('timerMessage').textContent='Your quiet moment is ready.';}
+function toggleTimer(){if(interval){clearInterval(interval);interval=null;document.getElementById('timerStart').textContent='Resume';document.getElementById('timerMessage').textContent='Paused. Return when you are ready.';return;}document.getElementById('timerStart').textContent='Pause';document.getElementById('timerMessage').textContent='Breathe gently. There is nowhere else you need to be.';interval=setInterval(()=>{remaining--;paintTimer();if(remaining<=0){clearInterval(interval);interval=null;document.getElementById('timerStart').textContent='Start again';document.getElementById('timerMessage').textContent='Your practice is complete. Take a moment before moving on.';}},1000);}
+function resetTimer(){setTimer(5);}
+function saveEntry(){const t=document.getElementById('journalText'),v=t.value.trim();if(!v){alert('Write a little reflection before saving.');return;}let arr=JSON.parse(localStorage.getItem('sutraEntries')||'[]');arr.unshift({date:new Date().toLocaleString(),text:v});localStorage.setItem('sutraEntries',JSON.stringify(arr.slice(0,50)));t.value='';renderEntries();alert('Your reflection has been saved on this device.');}
+function renderEntries(){const el=document.getElementById('entries');let arr=JSON.parse(localStorage.getItem('sutraEntries')||'[]');el.innerHTML=arr.length?arr.map(x=>`<div class="entry"><small>${escapeHtml(x.date)}</small>${escapeHtml(x.text)}</div>`).join(''):'<p class="notice">Your saved reflections will appear here.</p>';}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+const quotes=["You do not have to see the whole staircase. Begin with the step beneath your feet.","Let today be shaped by intention, not only by urgency.","A softer way forward is still a way forward.","Return to this moment. It is where your life is happening.","Make space for what nourishes you, one choice at a time."];
+const day=Math.floor(Date.now()/86400000)%quotes.length;document.getElementById('dailyQuote').textContent='“'+quotes[day]+'”';
+if('serviceWorker' in navigator && location.protocol.startsWith('http')){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}
+</script>
+</body></html>

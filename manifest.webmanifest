@@ -1,0 +1,17 @@
+{
+  "name": "The Everyday Sutra",
+  "short_name": "Everyday Sutra",
+  "description": "Ancient wisdom, modern living, meaningful growth.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101024",
+  "theme_color": "#111126",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
